@@ -5,8 +5,15 @@
     <link>https://questure.poliziadistato.it/it/Mantova</link>
     <description>Feed RSS non ufficiale generato automaticamente a partire dalle pagine di archivio della Questura di Mantova, dai feed RSS della Polizia di Stato (nazionale e FeedBurner, filtrati sui soli comunicati relativi a Mantova) e da un mirror RSS di terze parti già specifico per Mantova.</description>
     <language>it-it</language>
-    <lastBuildDate>Mon, 30 Nov 2026 08:01:36 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:01:37 +0100</lastBuildDate>
     <atom:link href="https://mbmichele.github.io/feed_questura_mn/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Evade dai domiciliari, Polizia di Stato arresta cittadino ucraino.</title>
+      <link>https://questure.poliziadistato.it/it/Mantova/articolo/10226b0d2c99444c2126507775</link>
+      <guid isPermaLink="false">4bb743b42186d9d5bc8340ab9170ba69a41ca0be</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0100</pubDate>
+      <description>Evade dai domiciliari, Polizia di Stato arresta cittadino ucraino.</description>
+    </item>
     <item>
       <title>Polizia di Stato, Mantova: evaso dagli arresti domiciliari, rintracciato e arrestato dalla Polizia di Stato.</title>
       <link>https://questure.poliziadistato.it/it/Mantova/articolo/10226b06f25ad0bb6484035313</link>
