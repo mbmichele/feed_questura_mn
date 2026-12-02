@@ -5,7 +5,7 @@
     <link>https://questure.poliziadistato.it/it/Mantova</link>
     <description>Feed RSS non ufficiale generato automaticamente a partire dalle pagine di archivio della Questura di Mantova, dai feed RSS della Polizia di Stato (nazionale e FeedBurner, filtrati sui soli comunicati relativi a Mantova) e da un mirror RSS di terze parti già specifico per Mantova.</description>
     <language>it-it</language>
-    <lastBuildDate>Wed, 02 Dec 2026 22:01:31 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:01:41 +0100</lastBuildDate>
     <atom:link href="https://mbmichele.github.io/feed_questura_mn/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Evade dai domiciliari, Polizia di Stato arresta cittadino ucraino.</title>
@@ -62,13 +62,6 @@
       <guid isPermaLink="false">49cbbed1591aaf13673b91ade006384383d4f4f1</guid>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0100</pubDate>
       <description>Mantova: Sextortion, la Polizia di Stato denuncia cinque persone.</description>
-    </item>
-    <item>
-      <title>Polizia di Stato, Mantova: intensificati i servizi di controllo di polizia giudiziaria in occasione di Halloween. Quattro persone arrestate e quattro deferite all’Autorità Giudiziaria</title>
-      <link>https://questure.poliziadistato.it/it/Mantova/articolo/10226ae8e0721ea65627502090</link>
-      <guid isPermaLink="false">6b4191c45f05aec554ff6daaed6b1aad9b687fc7</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0100</pubDate>
-      <description>Polizia di Stato, Mantova: intensificati i servizi di controllo di polizia giudiziaria in occasione di Halloween. Quattro persone arrestate e quattro deferite all’Autorità Giudiziaria</description>
     </item>
     <item>
       <title>ACI 59ª Giornata dell'automobilista: premiata la Polizia di Stato</title>
