@@ -5,7 +5,7 @@
     <link>https://questure.poliziadistato.it/it/Mantova</link>
     <description>Feed RSS non ufficiale generato automaticamente a partire dalle pagine di archivio della Questura di Mantova, dai feed RSS della Polizia di Stato (nazionale e FeedBurner, filtrati sui soli comunicati relativi a Mantova) e da un mirror RSS di terze parti già specifico per Mantova.</description>
     <language>it-it</language>
-    <lastBuildDate>Thu, 03 Dec 2026 13:01:35 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:01:34 +0100</lastBuildDate>
     <atom:link href="https://mbmichele.github.io/feed_questura_mn/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Evade dai domiciliari, Polizia di Stato arresta cittadino ucraino.</title>
@@ -55,13 +55,6 @@
       <guid isPermaLink="false">d9fd08a1bd0ac6a76542b13b3b665f7de6b19637</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0100</pubDate>
       <description>Nella giornata dedicata alla commemorazione dei defunti la Polizia di Stato ricorda i suoi Caduti</description>
-    </item>
-    <item>
-      <title>Mantova: Sextortion, la Polizia di Stato denuncia cinque persone.</title>
-      <link>https://questure.poliziadistato.it/it/Mantova/articolo/10226ae9c4345ff9a846767781</link>
-      <guid isPermaLink="false">49cbbed1591aaf13673b91ade006384383d4f4f1</guid>
-      <pubDate>Tue, 03 Nov 2026 11:49:15 +0100</pubDate>
-      <description>Mantova: Sextortion, la Polizia di Stato denuncia cinque persone.</description>
     </item>
     <item>
       <title>ACI 59ª Giornata dell'automobilista: premiata la Polizia di Stato</title>
