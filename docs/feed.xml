@@ -5,7 +5,7 @@
     <link>https://questure.poliziadistato.it/it/Mantova</link>
     <description>Feed RSS non ufficiale generato automaticamente a partire dalle pagine di archivio della Questura di Mantova, dai feed RSS della Polizia di Stato (nazionale e FeedBurner, filtrati sui soli comunicati relativi a Mantova) e da un mirror RSS di terze parti già specifico per Mantova.</description>
     <language>it-it</language>
-    <lastBuildDate>Wed, 09 Dec 2026 13:01:37 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:01:29 +0100</lastBuildDate>
     <atom:link href="https://mbmichele.github.io/feed_questura_mn/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Polizia di Stato: 7 dicembre 1959 nasceva il Corpo di Polizia Femminile</title>
@@ -48,13 +48,6 @@
       <guid isPermaLink="false">e7a12bf3c377addb660e58dd1fa44f31de699f3b</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0100</pubDate>
       <description>Mantova, utilizza una carta d’identità elettronica priva di microchip per sostenere l’esame della patente di guida: scatta il sequestro della Polizia di Stato</description>
-    </item>
-    <item>
-      <title>Mantova: auto mai consegnate e false rottamazioni, tre persone denunciate dalla Polizia di Stato</title>
-      <link>https://questure.poliziadistato.it/it/Mantova/articolo/10226af1a89089ef8369185824</link>
-      <guid isPermaLink="false">3689bd251c3f52a303dc550fd275f5540740180b</guid>
-      <pubDate>Mon, 09 Nov 2026 12:19:15 +0100</pubDate>
-      <description>Mantova: auto mai consegnate e false rottamazioni, tre persone denunciate dalla Polizia di Stato</description>
     </item>
     <item>
       <title>Nella giornata dedicata alla commemorazione dei defunti la Polizia di Stato ricorda i suoi Caduti</title>
