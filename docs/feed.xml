@@ -5,8 +5,15 @@
     <link>https://questure.poliziadistato.it/it/Mantova</link>
     <description>Feed RSS non ufficiale generato automaticamente a partire dalle pagine di archivio della Questura di Mantova, dai feed RSS della Polizia di Stato (nazionale e FeedBurner, filtrati sui soli comunicati relativi a Mantova) e da un mirror RSS di terze parti già specifico per Mantova.</description>
     <language>it-it</language>
-    <lastBuildDate>Thu, 17 Dec 2026 16:01:35 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:30:17 +0100</lastBuildDate>
     <atom:link href="https://mbmichele.github.io/feed_questura_mn/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Operazione antidroga della Polizia di Stato. esecuzione di misure cautelari e perquisizioni</title>
+      <link>https://questure.poliziadistato.it/it/Mantova/articolo/10226b23fb9a4b385002418093</link>
+      <guid isPermaLink="false">7d5c917db0ae74998c8d007a8cad809e5ff4522a</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0100</pubDate>
+      <description>Operazione antidroga della Polizia di Stato. esecuzione di misure cautelari e perquisizioni</description>
+    </item>
     <item>
       <title>Polizia di Stato, Mantova: tenta di nascondere la cocaina alla vista della Volante e poi si dà alla fuga. Arrestato dalla polizia di stato per resistenza a pubblico ufficiale e detenzione ai fini di spaccio</title>
       <link>https://questure.poliziadistato.it/it/Mantova/articolo/10226b23a3ced7e43638779277</link>
@@ -74,7 +81,7 @@
       <title>Nella giornata dedicata alla commemorazione dei defunti la Polizia di Stato ricorda i suoi Caduti</title>
       <link>https://questure.poliziadistato.it/it/Mantova/articolo/10226aeae738c32bc915237362</link>
       <guid isPermaLink="false">d9fd08a1bd0ac6a76542b13b3b665f7de6b19637</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0100</pubDate>
+      <pubDate>Wed, 04 Nov 2026 09:19:33 +0100</pubDate>
       <description>Nella giornata dedicata alla commemorazione dei defunti la Polizia di Stato ricorda i suoi Caduti</description>
     </item>
     <item>
