@@ -5,7 +5,7 @@
     <link>https://questure.poliziadistato.it/it/Mantova</link>
     <description>Feed RSS non ufficiale generato automaticamente a partire dalle pagine di archivio della Questura di Mantova, dai feed RSS della Polizia di Stato (nazionale e FeedBurner, filtrati sui soli comunicati relativi a Mantova) e da un mirror RSS di terze parti già specifico per Mantova.</description>
     <language>it-it</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:01:35 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:01:30 +0100</lastBuildDate>
     <atom:link href="https://mbmichele.github.io/feed_questura_mn/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Polizia di Stato, Mantova: tenta di nascondere la cocaina alla vista della Volante e poi si dà alla fuga. Arrestato dalla polizia di stato per resistenza a pubblico ufficiale e detenzione ai fini di spaccio</title>
@@ -76,13 +76,6 @@
       <guid isPermaLink="false">d9fd08a1bd0ac6a76542b13b3b665f7de6b19637</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0100</pubDate>
       <description>Nella giornata dedicata alla commemorazione dei defunti la Polizia di Stato ricorda i suoi Caduti</description>
-    </item>
-    <item>
-      <title>ACI 59ª Giornata dell'automobilista: premiata la Polizia di Stato</title>
-      <link>https://questure.poliziadistato.it/it/Mantova/articolo/10226ac663c913476435512001</link>
-      <guid isPermaLink="false">5212fe144db5e72046f2fbcc6421cbf23a89c859</guid>
-      <pubDate>Wed, 07 Oct 2026 15:39:39 +0200</pubDate>
-      <description>ACI 59ª Giornata dell'automobilista: premiata la Polizia di Stato</description>
     </item>
     <item>
       <title>La Polizia di Stato celebra il suo Santo Patrono San Michele Arcangelo.</title>
