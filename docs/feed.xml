@@ -5,8 +5,15 @@
     <link>https://questure.poliziadistato.it/it/Mantova</link>
     <description>Feed RSS non ufficiale generato automaticamente a partire dalle pagine di archivio della Questura di Mantova, dai feed RSS della Polizia di Stato (nazionale e FeedBurner, filtrati sui soli comunicati relativi a Mantova) e da un mirror RSS di terze parti già specifico per Mantova.</description>
     <language>it-it</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:01:39 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:01:39 +0100</lastBuildDate>
     <atom:link href="https://mbmichele.github.io/feed_questura_mn/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Polizia di Stato, Mantova e Curtatone: servizio straordinario di controllo del territorio. 74 persone identificate e 10 esercizi commerciali controllati.</title>
+      <link>https://questure.poliziadistato.it/it/Mantova/articolo/10226b254dcf03197531346762</link>
+      <guid isPermaLink="false">0bc03143b4a308091a59506c550bcf17af189442</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0100</pubDate>
+      <description>Polizia di Stato, Mantova e Curtatone: servizio straordinario di controllo del territorio. 74 persone identificate e 10 esercizi commerciali controllati.</description>
+    </item>
     <item>
       <title>Falso cambio di IBAN, nel mirino due aziende mantovane. la Polizia di Stato denuncia due uomini e sventato un raggiro da oltre 50 mila euro</title>
       <link>https://questure.poliziadistato.it/it/Mantova/articolo/10226b25072c17f95057418536</link>
@@ -69,13 +76,6 @@
       <guid isPermaLink="false">3c688c6bf33bbd3ea9012da3ed19ba78ceb65ce5</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0100</pubDate>
       <description>25 NOVEMBRE – GIORNATA INTERNAZIONALE CONTRO LA VIOLENZA SULLE DONNE</description>
-    </item>
-    <item>
-      <title>Polizia di Stato, Mantova: arrestato cinquantaquattrenne italiano per resistenza a pubblico ufficiale e lesioni personali</title>
-      <link>https://questure.poliziadistato.it/it/Mantova/articolo/10226b0464514b363680574637</link>
-      <guid isPermaLink="false">a44d4cf74cad12aef94d45a77eedf90d9e90623d</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0100</pubDate>
-      <description>Polizia di Stato, Mantova: arrestato cinquantaquattrenne italiano per resistenza a pubblico ufficiale e lesioni personali</description>
     </item>
     <item>
       <title>La Polizia di Stato celebra il suo Santo Patrono San Michele Arcangelo.</title>
