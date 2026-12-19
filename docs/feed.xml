@@ -5,8 +5,15 @@
     <link>https://questure.poliziadistato.it/it/Mantova</link>
     <description>Feed RSS non ufficiale generato automaticamente a partire dalle pagine di archivio della Questura di Mantova, dai feed RSS della Polizia di Stato (nazionale e FeedBurner, filtrati sui soli comunicati relativi a Mantova) e da un mirror RSS di terze parti già specifico per Mantova.</description>
     <language>it-it</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:01:32 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:01:44 +0100</lastBuildDate>
     <atom:link href="https://mbmichele.github.io/feed_questura_mn/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Polizia di Stato, Mantova: Borgo Virgilio, rissa con armi da taglio e somministrazione di alcol a minori: il Questore dispone la chiusura del locale per 10 giorni</title>
+      <link>https://questure.poliziadistato.it/it/Mantova/articolo/10226b265ee005579054577168</link>
+      <guid isPermaLink="false">14eb0013352da7c0bbe5325f3fd6203cf9aad74e</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0100</pubDate>
+      <description>Polizia di Stato, Mantova: Borgo Virgilio, rissa con armi da taglio e somministrazione di alcol a minori: il Questore dispone la chiusura del locale per 10 giorni</description>
+    </item>
     <item>
       <title>Polizia di Stato, Mantova e Curtatone: servizio straordinario di controllo del territorio. 74 persone identificate e 10 esercizi commerciali controllati.</title>
       <link>https://questure.poliziadistato.it/it/Mantova/articolo/10226b254dcf03197531346762</link>
@@ -64,18 +71,18 @@
       <description>Evade dai domiciliari, Polizia di Stato arresta cittadino ucraino.</description>
     </item>
     <item>
+      <title>25 NOVEMBRE – GIORNATA INTERNAZIONALE CONTRO LA VIOLENZA SULLE DONNE</title>
+      <link>https://questure.poliziadistato.it/it/Mantova/articolo/10226b06be1624b53695405580</link>
+      <guid isPermaLink="false">3c688c6bf33bbd3ea9012da3ed19ba78ceb65ce5</guid>
+      <pubDate>Wed, 25 Nov 2026 12:19:28 +0100</pubDate>
+      <description>25 NOVEMBRE – GIORNATA INTERNAZIONALE CONTRO LA VIOLENZA SULLE DONNE</description>
+    </item>
+    <item>
       <title>Polizia di Stato, Mantova: evaso dagli arresti domiciliari, rintracciato e arrestato dalla Polizia di Stato.</title>
       <link>https://questure.poliziadistato.it/it/Mantova/articolo/10226b06f25ad0bb6484035313</link>
       <guid isPermaLink="false">683200df909a342d27a0c0a2e47526a2203f6086</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0100</pubDate>
       <description>Polizia di Stato, Mantova: evaso dagli arresti domiciliari, rintracciato e arrestato dalla Polizia di Stato.</description>
-    </item>
-    <item>
-      <title>25 NOVEMBRE – GIORNATA INTERNAZIONALE CONTRO LA VIOLENZA SULLE DONNE</title>
-      <link>https://questure.poliziadistato.it/it/Mantova/articolo/10226b06be1624b53695405580</link>
-      <guid isPermaLink="false">3c688c6bf33bbd3ea9012da3ed19ba78ceb65ce5</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0100</pubDate>
-      <description>25 NOVEMBRE – GIORNATA INTERNAZIONALE CONTRO LA VIOLENZA SULLE DONNE</description>
     </item>
     <item>
       <title>La Polizia di Stato celebra il suo Santo Patrono San Michele Arcangelo.</title>
