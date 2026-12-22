@@ -5,8 +5,15 @@
     <link>https://questure.poliziadistato.it/it/Mantova</link>
     <description>Feed RSS non ufficiale generato automaticamente a partire dalle pagine di archivio della Questura di Mantova, dai feed RSS della Polizia di Stato (nazionale e FeedBurner, filtrati sui soli comunicati relativi a Mantova) e da un mirror RSS di terze parti già specifico per Mantova.</description>
     <language>it-it</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:01:35 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:01:31 +0100</lastBuildDate>
     <atom:link href="https://mbmichele.github.io/feed_questura_mn/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>La Polizia di Stato presenta “Il Mio Diario”. Un viaggio tra i valori della legalità, del rispetto e della sicurezza</title>
+      <link>https://questure.poliziadistato.it/it/Mantova/articolo/10226b2a77ba5237c452832303</link>
+      <guid isPermaLink="false">a3e46718d9f093f56f1478f03bd1940bf342355a</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0100</pubDate>
+      <description>La Polizia di Stato presenta “Il Mio Diario”. Un viaggio tra i valori della legalità, del rispetto e della sicurezza</description>
+    </item>
     <item>
       <title>Polizia di Stato, Mantova: festività natalizie, più sicurezza nelle vie del centro: in campo anche il Reparto a Cavallo della Questura di Torino.</title>
       <link>https://questure.poliziadistato.it/it/Mantova/articolo/10226b267f6756a99033468257</link>
@@ -71,13 +78,6 @@
       <description>Polizia di Stato: 7 dicembre 1959 nasceva il Corpo di Polizia Femminile</description>
     </item>
     <item>
-      <title>Evade dai domiciliari, Polizia di Stato arresta cittadino ucraino.</title>
-      <link>https://questure.poliziadistato.it/it/Mantova/articolo/10226b0d2c99444c2126507775</link>
-      <guid isPermaLink="false">4bb743b42186d9d5bc8340ab9170ba69a41ca0be</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0100</pubDate>
-      <description>Evade dai domiciliari, Polizia di Stato arresta cittadino ucraino.</description>
-    </item>
-    <item>
       <title>La Polizia di Stato celebra il suo Santo Patrono San Michele Arcangelo.</title>
       <link>https://questure.poliziadistato.it/it/Mantova/articolo/10226abbfeb1151c3021928143</link>
       <guid isPermaLink="false">590eee607985cd4368fbdf831b84883a348f5999</guid>
@@ -139,13 +139,6 @@
       <guid isPermaLink="false">58c8f282487183384ed8aa801bdff0a65a8c8c81</guid>
       <pubDate>Wed, 08 May 2024 00:00:00 +0200</pubDate>
       <description>La Lamborghini della Polizia di Stato a Mantova: piccoli ospiti</description>
-    </item>
-    <item>
-      <title>“LE VITTIME DELL’ODIO” - OSCAD a Mantova - incontro con le scuole.</title>
-      <link>https://questure.poliziadistato.it/it/Mantova/articolo/10226627d34b99c43935597071</link>
-      <guid isPermaLink="false">842bcd3bbce0cf743970a920fc52767da53abac1</guid>
-      <pubDate>Tue, 23 Apr 2024 00:00:00 +0200</pubDate>
-      <description>“LE VITTIME DELL’ODIO” - OSCAD a Mantova - incontro con le scuole.</description>
     </item>
   </channel>
 </rss>
